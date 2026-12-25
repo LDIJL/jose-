@@ -1,0 +1,708 @@
+{
+  "duracion": 30.0,
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+20%",
+  "escenas": [
+    {
+      "id": 1,
+      "nombre": "gancho",
+      "inicio": 0.0,
+      "fin": 3.682,
+      "inicio_voz": 0.08,
+      "fin_voz": 3.672,
+      "texto": "Si quieres comenzar a cultivar lechugas en casa con hidroponía, evita estos tres errores."
+    },
+    {
+      "id": 2,
+      "nombre": "error1",
+      "inicio": 3.682,
+      "fin": 8.527,
+      "inicio_voz": 3.762,
+      "fin_voz": 8.497,
+      "texto": "Primero: utilizar cualquier recipiente sin proteger las raíces de la luz, porque puede favorecer la aparición de algas."
+    },
+    {
+      "id": 3,
+      "nombre": "error2",
+      "inicio": 8.527,
+      "fin": 13.433,
+      "inicio_voz": 8.607,
+      "fin_voz": 13.403,
+      "texto": "Segundo: agregar nutrientes sin respetar las cantidades recomendadas. Más fertilizante no significa más crecimiento."
+    },
+    {
+      "id": 4,
+      "nombre": "error3",
+      "inicio": 13.433,
+      "fin": 20.299,
+      "inicio_voz": 13.513,
+      "fin_voz": 20.249,
+      "texto": "Tercero: olvidarte de revisar el pH del agua. Para muchas hortalizas de hoja, un rango aproximado de 5.5 a 6.5 es un buen punto de partida."
+    },
+    {
+      "id": 5,
+      "nombre": "cta",
+      "inicio": 20.299,
+      "fin": 30.0,
+      "inicio_voz": 20.379,
+      "fin_voz": 28.444,
+      "texto": "La hidroponía es más sencilla cuando sabes qué hacer y en qué orden. Si quieres aprender desde cero, en mi ebook te explico cómo construir tu primer huerto hidropónico paso a paso. Encuéntralo en el enlace de mi perfil."
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Si",
+      "inicio": 0.08,
+      "fin": 0.179,
+      "escena": 1
+    },
+    {
+      "texto": "quieres",
+      "inicio": 0.189,
+      "fin": 0.398,
+      "escena": 1
+    },
+    {
+      "texto": "comenzar",
+      "inicio": 0.408,
+      "fin": 0.764,
+      "escena": 1
+    },
+    {
+      "texto": "a",
+      "inicio": 0.775,
+      "fin": 0.816,
+      "escena": 1
+    },
+    {
+      "texto": "cultivar",
+      "inicio": 0.827,
+      "fin": 1.141,
+      "escena": 1
+    },
+    {
+      "texto": "lechugas",
+      "inicio": 1.151,
+      "fin": 1.525,
+      "escena": 1
+    },
+    {
+      "texto": "en",
+      "inicio": 1.535,
+      "fin": 1.639,
+      "escena": 1
+    },
+    {
+      "texto": "casa",
+      "inicio": 1.65,
+      "fin": 1.84,
+      "escena": 1
+    },
+    {
+      "texto": "con",
+      "inicio": 1.851,
+      "fin": 1.939,
+      "escena": 1
+    },
+    {
+      "texto": "hidroponía",
+      "inicio": 1.95,
+      "fin": 2.472,
+      "escena": 1
+    },
+    {
+      "texto": "evita",
+      "inicio": 2.529,
+      "fin": 2.8,
+      "escena": 1
+    },
+    {
+      "texto": "estos",
+      "inicio": 2.811,
+      "fin": 3.063,
+      "escena": 1
+    },
+    {
+      "texto": "tres",
+      "inicio": 3.073,
+      "fin": 3.251,
+      "escena": 1
+    },
+    {
+      "texto": "errores",
+      "inicio": 3.262,
+      "fin": 3.672,
+      "escena": 1
+    },
+    {
+      "texto": "Primero",
+      "inicio": 3.762,
+      "fin": 4.089,
+      "escena": 2
+    },
+    {
+      "texto": "utilizar",
+      "inicio": 4.157,
+      "fin": 4.547,
+      "escena": 2
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 4.557,
+      "fin": 4.78,
+      "escena": 2
+    },
+    {
+      "texto": "recipiente",
+      "inicio": 4.79,
+      "fin": 5.217,
+      "escena": 2
+    },
+    {
+      "texto": "sin",
+      "inicio": 5.227,
+      "fin": 5.383,
+      "escena": 2
+    },
+    {
+      "texto": "proteger",
+      "inicio": 5.394,
+      "fin": 5.727,
+      "escena": 2
+    },
+    {
+      "texto": "las",
+      "inicio": 5.738,
+      "fin": 5.883,
+      "escena": 2
+    },
+    {
+      "texto": "raíces",
+      "inicio": 5.894,
+      "fin": 6.248,
+      "escena": 2
+    },
+    {
+      "texto": "de",
+      "inicio": 6.258,
+      "fin": 6.321,
+      "escena": 2
+    },
+    {
+      "texto": "la",
+      "inicio": 6.331,
+      "fin": 6.394,
+      "escena": 2
+    },
+    {
+      "texto": "luz",
+      "inicio": 6.404,
+      "fin": 6.675,
+      "escena": 2
+    },
+    {
+      "texto": "porque",
+      "inicio": 6.727,
+      "fin": 6.894,
+      "escena": 2
+    },
+    {
+      "texto": "puede",
+      "inicio": 6.904,
+      "fin": 7.054,
+      "escena": 2
+    },
+    {
+      "texto": "favorecer",
+      "inicio": 7.064,
+      "fin": 7.551,
+      "escena": 2
+    },
+    {
+      "texto": "la",
+      "inicio": 7.561,
+      "fin": 7.634,
+      "escena": 2
+    },
+    {
+      "texto": "aparición",
+      "inicio": 7.644,
+      "fin": 8.016,
+      "escena": 2
+    },
+    {
+      "texto": "de",
+      "inicio": 8.027,
+      "fin": 8.12,
+      "escena": 2
+    },
+    {
+      "texto": "algas",
+      "inicio": 8.131,
+      "fin": 8.497,
+      "escena": 2
+    },
+    {
+      "texto": "Segundo",
+      "inicio": 8.607,
+      "fin": 8.998,
+      "escena": 3
+    },
+    {
+      "texto": "agregar",
+      "inicio": 9.047,
+      "fin": 9.384,
+      "escena": 3
+    },
+    {
+      "texto": "nutrientes",
+      "inicio": 9.395,
+      "fin": 9.758,
+      "escena": 3
+    },
+    {
+      "texto": "sin",
+      "inicio": 9.769,
+      "fin": 9.915,
+      "escena": 3
+    },
+    {
+      "texto": "respetar",
+      "inicio": 9.925,
+      "fin": 10.22,
+      "escena": 3
+    },
+    {
+      "texto": "las",
+      "inicio": 10.231,
+      "fin": 10.366,
+      "escena": 3
+    },
+    {
+      "texto": "cantidades",
+      "inicio": 10.377,
+      "fin": 10.844,
+      "escena": 3
+    },
+    {
+      "texto": "recomendadas",
+      "inicio": 10.854,
+      "fin": 11.448,
+      "escena": 3
+    },
+    {
+      "texto": "Más",
+      "inicio": 11.451,
+      "fin": 11.63,
+      "escena": 3
+    },
+    {
+      "texto": "fertilizante",
+      "inicio": 11.64,
+      "fin": 12.142,
+      "escena": 3
+    },
+    {
+      "texto": "no",
+      "inicio": 12.153,
+      "fin": 12.288,
+      "escena": 3
+    },
+    {
+      "texto": "significa",
+      "inicio": 12.298,
+      "fin": 12.687,
+      "escena": 3
+    },
+    {
+      "texto": "más",
+      "inicio": 12.697,
+      "fin": 12.906,
+      "escena": 3
+    },
+    {
+      "texto": "crecimiento",
+      "inicio": 12.916,
+      "fin": 13.403,
+      "escena": 3
+    },
+    {
+      "texto": "Tercero",
+      "inicio": 13.513,
+      "fin": 13.902,
+      "escena": 4
+    },
+    {
+      "texto": "olvidarte",
+      "inicio": 13.948,
+      "fin": 14.354,
+      "escena": 4
+    },
+    {
+      "texto": "de",
+      "inicio": 14.364,
+      "fin": 14.458,
+      "escena": 4
+    },
+    {
+      "texto": "revisar",
+      "inicio": 14.468,
+      "fin": 14.843,
+      "escena": 4
+    },
+    {
+      "texto": "el",
+      "inicio": 14.854,
+      "fin": 14.968,
+      "escena": 4
+    },
+    {
+      "texto": "pH",
+      "inicio": 14.979,
+      "fin": 15.203,
+      "escena": 4
+    },
+    {
+      "texto": "del",
+      "inicio": 15.214,
+      "fin": 15.349,
+      "escena": 4
+    },
+    {
+      "texto": "agua",
+      "inicio": 15.359,
+      "fin": 15.574,
+      "escena": 4
+    },
+    {
+      "texto": "Para",
+      "inicio": 15.59,
+      "fin": 15.712,
+      "escena": 4
+    },
+    {
+      "texto": "muchas",
+      "inicio": 15.722,
+      "fin": 15.99,
+      "escena": 4
+    },
+    {
+      "texto": "hortalizas",
+      "inicio": 16.001,
+      "fin": 16.421,
+      "escena": 4
+    },
+    {
+      "texto": "de",
+      "inicio": 16.431,
+      "fin": 16.504,
+      "escena": 4
+    },
+    {
+      "texto": "hoja",
+      "inicio": 16.514,
+      "fin": 16.785,
+      "escena": 4
+    },
+    {
+      "texto": "un",
+      "inicio": 16.861,
+      "fin": 16.945,
+      "escena": 4
+    },
+    {
+      "texto": "rango",
+      "inicio": 16.955,
+      "fin": 17.163,
+      "escena": 4
+    },
+    {
+      "texto": "aproximado",
+      "inicio": 17.174,
+      "fin": 17.617,
+      "escena": 4
+    },
+    {
+      "texto": "de",
+      "inicio": 17.628,
+      "fin": 17.711,
+      "escena": 4
+    },
+    {
+      "texto": "5.5 a 6.5",
+      "inicio": 17.722,
+      "fin": 19.227,
+      "escena": 4
+    },
+    {
+      "texto": "es",
+      "inicio": 19.237,
+      "fin": 19.352,
+      "escena": 4
+    },
+    {
+      "texto": "un",
+      "inicio": 19.362,
+      "fin": 19.466,
+      "escena": 4
+    },
+    {
+      "texto": "buen",
+      "inicio": 19.477,
+      "fin": 19.664,
+      "escena": 4
+    },
+    {
+      "texto": "punto",
+      "inicio": 19.675,
+      "fin": 19.835,
+      "escena": 4
+    },
+    {
+      "texto": "de",
+      "inicio": 19.846,
+      "fin": 19.929,
+      "escena": 4
+    },
+    {
+      "texto": "partida",
+      "inicio": 19.94,
+      "fin": 20.249,
+      "escena": 4
+    },
+    {
+      "texto": "La",
+      "inicio": 20.379,
+      "fin": 20.428,
+      "escena": 5
+    },
+    {
+      "texto": "hidroponía",
+      "inicio": 20.439,
+      "fin": 20.881,
+      "escena": 5
+    },
+    {
+      "texto": "es",
+      "inicio": 20.891,
+      "fin": 21.006,
+      "escena": 5
+    },
+    {
+      "texto": "más",
+      "inicio": 21.016,
+      "fin": 21.13,
+      "escena": 5
+    },
+    {
+      "texto": "sencilla",
+      "inicio": 21.141,
+      "fin": 21.568,
+      "escena": 5
+    },
+    {
+      "texto": "cuando",
+      "inicio": 21.578,
+      "fin": 21.748,
+      "escena": 5
+    },
+    {
+      "texto": "sabes",
+      "inicio": 21.758,
+      "fin": 22.06,
+      "escena": 5
+    },
+    {
+      "texto": "qué",
+      "inicio": 22.071,
+      "fin": 22.126,
+      "escena": 5
+    },
+    {
+      "texto": "hacer",
+      "inicio": 22.137,
+      "fin": 22.397,
+      "escena": 5
+    },
+    {
+      "texto": "y",
+      "inicio": 22.407,
+      "fin": 22.501,
+      "escena": 5
+    },
+    {
+      "texto": "en",
+      "inicio": 22.512,
+      "fin": 22.605,
+      "escena": 5
+    },
+    {
+      "texto": "qué",
+      "inicio": 22.616,
+      "fin": 22.7,
+      "escena": 5
+    },
+    {
+      "texto": "orden",
+      "inicio": 22.711,
+      "fin": 22.989,
+      "escena": 5
+    },
+    {
+      "texto": "Si",
+      "inicio": 22.989,
+      "fin": 23.116,
+      "escena": 5
+    },
+    {
+      "texto": "quieres",
+      "inicio": 23.127,
+      "fin": 23.343,
+      "escena": 5
+    },
+    {
+      "texto": "aprender",
+      "inicio": 23.353,
+      "fin": 23.674,
+      "escena": 5
+    },
+    {
+      "texto": "desde",
+      "inicio": 23.684,
+      "fin": 23.866,
+      "escena": 5
+    },
+    {
+      "texto": "cero",
+      "inicio": 23.877,
+      "fin": 24.179,
+      "escena": 5
+    },
+    {
+      "texto": "en",
+      "inicio": 24.251,
+      "fin": 24.33,
+      "escena": 5
+    },
+    {
+      "texto": "mi",
+      "inicio": 24.34,
+      "fin": 24.455,
+      "escena": 5
+    },
+    {
+      "texto": "ebook",
+      "inicio": 24.465,
+      "fin": 24.674,
+      "escena": 5
+    },
+    {
+      "texto": "te",
+      "inicio": 24.674,
+      "fin": 24.714,
+      "escena": 5
+    },
+    {
+      "texto": "explico",
+      "inicio": 24.681,
+      "fin": 24.961,
+      "escena": 5
+    },
+    {
+      "texto": "cómo",
+      "inicio": 24.971,
+      "fin": 25.121,
+      "escena": 5
+    },
+    {
+      "texto": "construir",
+      "inicio": 25.132,
+      "fin": 25.529,
+      "escena": 5
+    },
+    {
+      "texto": "tu",
+      "inicio": 25.54,
+      "fin": 25.58,
+      "escena": 5
+    },
+    {
+      "texto": "primer",
+      "inicio": 25.58,
+      "fin": 25.823,
+      "escena": 5
+    },
+    {
+      "texto": "huerto",
+      "inicio": 25.833,
+      "fin": 25.999,
+      "escena": 5
+    },
+    {
+      "texto": "hidropónico",
+      "inicio": 25.999,
+      "fin": 26.416,
+      "escena": 5
+    },
+    {
+      "texto": "paso",
+      "inicio": 26.426,
+      "fin": 26.629,
+      "escena": 5
+    },
+    {
+      "texto": "a",
+      "inicio": 26.64,
+      "fin": 26.68,
+      "escena": 5
+    },
+    {
+      "texto": "paso",
+      "inicio": 26.681,
+      "fin": 26.959,
+      "escena": 5
+    },
+    {
+      "texto": "Encuéntralo",
+      "inicio": 26.959,
+      "fin": 27.403,
+      "escena": 5
+    },
+    {
+      "texto": "en",
+      "inicio": 27.413,
+      "fin": 27.486,
+      "escena": 5
+    },
+    {
+      "texto": "el",
+      "inicio": 27.496,
+      "fin": 27.59,
+      "escena": 5
+    },
+    {
+      "texto": "enlace",
+      "inicio": 27.601,
+      "fin": 27.955,
+      "escena": 5
+    },
+    {
+      "texto": "de",
+      "inicio": 27.965,
+      "fin": 28.048,
+      "escena": 5
+    },
+    {
+      "texto": "mi",
+      "inicio": 28.059,
+      "fin": 28.153,
+      "escena": 5
+    },
+    {
+      "texto": "perfil",
+      "inicio": 28.163,
+      "fin": 28.444,
+      "escena": 5
+    }
+  ]
+}

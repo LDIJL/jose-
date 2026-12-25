@@ -1,0 +1,24 @@
+TALLER 3D PARA ANTIGRAVITY
+
+1. Descomprime esta carpeta donde quieras (por ejemplo, en Documentos).
+2. Instala Antigravity desde antigravity.google y entra con tu cuenta de Google. El plan gratis vale.
+3. En Antigravity, pulsa «New Project» y elige esta carpeta, «taller-3d». La skill ya va dentro: no hay que instalar nada más.
+4. Mete 1 vídeo del estilo que quieres en la carpeta «referencias».
+5. Elige el modelo Gemini 4 Hydrogen: es el que entra en el plan gratis.
+6. Abre PROMPTS.txt, copia el prompt, cambia lo que va entre corchetes y pégalo en Antigravity.
+
+¿No tienes historia? En historias-reales.txt hay 790 curiosidades de la Wikipedia, y en PROMPTS.txt, el prompt que te elige 10.
+
+Si te pide permiso para ejecutar hacer.py, medir.py o preparar.py, acéptalo: son los programas que dibujan el vídeo en tu ordenador. La primera vez tarda 1 o 2 minutos en prepararse.
+
+PARA QUE LA CUOTA GRATIS TE DURE MÁS
+- Vídeos cortos: de 12 a 14 segundos.
+- Corrige con una lista: «en el plano 2 no se ve la cara». No le pidas que lo rehaga entero.
+- Una conversación nueva para cada vídeo.
+
+LO QUE NECESITAS
+- Windows o Mac, con Google Chrome o Microsoft Edge.
+- Python. Si no lo tienes, pídeselo a Antigravity: «instala lo que haga falta para usar la skill motion-3d».
+- Con tarjeta gráfica va mucho más rápido; sin ella también funciona, con algo menos de calidad.
+
+Quédate solo con el estilo: los personajes, la historia y el texto, que sean tuyos.

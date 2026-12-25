@@ -1,0 +1,76 @@
+PROMPTS DEL VÍDEO
+Copia el que quieras, cambia lo que va entre [corchetes] y pégalo en Antigravity.
+
+
+======== EL QUE VALE PARA CUALQUIER ESTILO ========
+
+Usa la skill motion-3d. Mira el vídeo referencias/[MI-VIDEO].mp4 y hazme un vídeo [vertical (9:16)] de [12] segundos con ese mismo estilo: [CÓMO ES, en una frase: los personajes, el decorado, la luz y la cámara]. Quédate solo con el método: los personajes, el decorado y la historia son míos, no copies los suyos.
+
+La historia: «[TU HISTORIA, en 3 o 4 frases]»
+
+Subtítulos palabra a palabra, grandes, blancos y con borde negro. No me preguntes nada: haz el boceto, míralo, corrige lo que esté mal y saca el MP4 final.
+
+
+======== ESTILO 1 · HISTORIAS DE MUÑECOS DE BLOQUES ========
+
+Usa la skill motion-3d. Mira el vídeo referencias/estilo-bloques.mp4 y hazme un short vertical (9:16) de 12 segundos con ese mismo estilo: muñecos de bloques en un pueblo de colores, sol fuerte, cielo azul, y un plano nuevo cada segundo y medio. Quédate solo con el método: los personajes, el pueblo y la historia son míos, no copies los suyos.
+
+La historia: «En este pueblo, cada vez que dices gracias, creces un palmo. Así que se las di a todo el mundo: al cartero, al panadero y hasta a las palomas. Ahora vivo en la azotea.»
+
+Subtítulos palabra a palabra, grandes, blancos y con borde negro. No me preguntes nada: haz el boceto, míralo, corrige lo que esté mal y saca el MP4 final.
+
+
+======== ESTILO 2 · DOCUMENTAL DE MISTERIO (sin vídeo de referencia) ========
+
+Usa la skill motion-3d. Hazme un vídeo horizontal (16:9) de 12 segundos con estilo de documental de misterio en 3D: maquetas grises sin detalle, una sola figura roja, luz de linterna, polvo en el aire y la cámara avanzando despacio. Cuatro planos.
+
+La historia: «En 1911, un hombre que había trabajado en el Louvre descolgó la Mona Lisa y salió por la puerta con el cuadro debajo de la bata. Tardaron más de 2 años en recuperarla.»
+
+Subtítulos pequeños abajo y un rótulo grande con el año al empezar. Que se vea siempre bien la figura roja. No me preguntes nada: haz el boceto, míralo, corrige lo que esté mal y, cuando esté bien, para y enséñame el boceto antes de sacar el MP4.
+
+
+======== ESTILO 3 · LAS COSAS POR DENTRO (parte de un estilo de la carpeta) ========
+
+Usa la skill motion-3d y parte del estilo 04 (vista explotada): copia su escena y cambia lo que hay dentro. Hazme un short vertical (9:16) de 12 segundos que enseñe cómo funciona una cosa por dentro: un ascensor cortado por la mitad, con colores vivos, luz de estudio y la cámara acercándose a la pieza que lo frena. Cuatro planos.
+
+La historia: «Vas en un ascensor y se rompe el cable. ¿Te caes? No. Debajo de la cabina hay unas cuñas que muerden los raíles. Y se queda clavado.»
+
+Subtítulos palabra a palabra, grandes, blancos y con borde negro. No me preguntes nada: haz el boceto, míralo, corrige lo que esté mal y, cuando esté bien, para y enséñame el boceto antes de sacar el MP4.
+
+
+Para usar otro, cambia el 04 por el número del que quieras: 05 datos en rascacielos, 07 maqueta de noche, 08 circuito de noche, 09 viaje en miniatura, 10 producto como en un anuncio.
+
+
+======== ESTILO 4 · MONIGOTES EN UN DECORADO 3D ========
+
+Usa la skill motion-3d. Mira el vídeo referencias/estilo-monigotes.mp4 y hazme un short vertical (9:16) de 14 segundos con ese mismo estilo: monigotes planos de cabeza redonda y trazo negro grueso, metidos en un decorado 3D con mucho detalle y luz cálida, y la cámara siempre avanzando. Quédate solo con el método: los personajes, el decorado y la historia son míos, no copies los suyos.
+
+La historia: «En 1876, en Kentucky, empezó a llover carne del cielo. Dos hombres la probaron. ¿Qué era? Lo más probable: una bandada de buitres que vomitó en pleno vuelo.»
+
+Subtítulos palabra a palabra, grandes, blancos y con borde negro. No me preguntes nada: haz el boceto, míralo, corrige lo que esté mal y saca el MP4 final.
+
+
+======== 10 HISTORIAS REALES Y LA PLANTILLA ========
+
+Lee historias-reales.txt y elige las 10 mejores para un short de animación. De cada una dame solo el nombre y la primera frase del vídeo.
+
+Todas siguen esta plantilla:
+1. Alguien hace algo absurdo. Sin fecha, sin nombre y sin explicar nada.
+2. «Verás», y el contexto.
+3. Todos se ríen de él, o parece que va a acabar fatal.
+4. La explicación, al final.
+
+Cuando elija una, te pegaré su artículo de la Wikipedia y me escribirás la historia con esos 4 pasos, en unas 40 palabras. No inventes ningún dato: si algo no está en el artículo, no lo pongas.
+
+
+Después le escribes «La 2» (o la que quieras) y pegas debajo el texto de su artículo de la Wikipedia.
+
+
+======== PARA CORREGIR (en la misma conversación) ========
+
+Mira el boceto. Corrige esto:
+- En los planos [2, 5 y 6] la cámara queda tapada por un personaje: que se vean las caras de los dos que hablan.
+- En el plano [7] la cara sale cortada.
+- [La luz verde del césped mancha las caras: quítala.]
+
+Repite el boceto, míralo y, cuando esté bien, saca el MP4 final.
